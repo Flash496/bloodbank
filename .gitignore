@@ -1,0 +1,25 @@
+# Built artifacts
+bin/
+gen/
+out/
+build/
+.gradle/
+.kotlin/
+app/build/
+
+# Local configuration files
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Log files
+*.log
+replay_*.log
+hs_err_*.log
+
+# Secrets / API keys
+google-services.json
+app/google-services.json
+*.jks
+*.keystore
