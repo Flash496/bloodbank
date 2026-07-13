@@ -1,0 +1,114 @@
+[
+    {
+        "merged": "com.example.bloodbank.app-debug-40:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.bloodbank.app-main-42:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_activity_health_quiz.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\activity_health_quiz.xml"
+    },
+    {
+        "merged": "com.example.bloodbank.app-debug-40:/drawable_ic_blood_drop.xml.flat",
+        "source": "com.example.bloodbank.app-main-42:/drawable/ic_blood_drop.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_item_chat_user.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\item_chat_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\drawable_circle_background.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\drawable\\circle_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_activity_hospital_dashboard.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\activity_hospital_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_item_chat_sent.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\item_chat_sent.xml"
+    },
+    {
+        "merged": "com.example.bloodbank.app-debug-40:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.bloodbank.app-main-42:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_activity_sign_up.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\activity_sign_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_activity_history.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\activity_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_item_chat_received.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\item_chat_received.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_item_donor.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\item_donor.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_item_history.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\item_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_item_blood_request.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\item_blood_request.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_activity_request_blood.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\activity_request_blood.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_activity_maps.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\activity_maps.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_activity_register_donor.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\activity_register_donor.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\drawable_badge_urgency.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\drawable\\badge_urgency.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_activity_chat.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\activity_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_activity_chat_list.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\activity_chat_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\drawable_bg_message_sent.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\drawable\\bg_message_sent.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\layout_activity_find_donors.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\layout\\activity_find_donors.xml"
+    },
+    {
+        "merged": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-debug-40:\\drawable_bg_message_received.xml.flat",
+        "source": "C:\\Users\\Dbaul\\.gradle\\daemon\\9.3.0\\com.example.bloodbank.app-main-42:\\drawable\\bg_message_received.xml"
+    }
+]

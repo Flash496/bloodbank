@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Blood Bank theme colors -->
+    <color name="primary">#C62828</color> <!-- Blood red -->
+    <color name="primary_variant">#8E0000</color>
+    <color name="secondary">#D32F2F</color>
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_background">#212121</color>
+    <color name="text_muted">#757575</color>
+
+    <color name="urgency_normal">#4CAF50</color>
+    <color name="urgency_urgent">#FF9800</color>
+    <color name="urgency_critical">#F44336</color>
+</resources>

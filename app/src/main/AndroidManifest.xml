@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Bloodbank">
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Bloodbank">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Bloodbank" />
+
+        <activity
+            android:name=".SignUpActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Bloodbank" />
+
+        <activity
+            android:name=".HospitalDashboardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Bloodbank" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Bloodbank" />
+
+        <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+        <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+        <uses-permission android:name="android.permission.INTERNET" />
+        <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+        <service
+            android:name=".MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <activity
+            android:name=".ChatListActivity"
+            android:exported="false"
+            android:label="Messages" />
+
+        <activity
+            android:name=".HistoryActivity"
+            android:exported="false"
+            android:label="Donation History" />
+
+        <activity
+            android:name=".HealthQuizActivity"
+            android:exported="false"
+            android:label="Eligibility Quiz" />
+
+        <activity
+            android:name=".ChatActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MapsActivity"
+            android:exported="false"
+            android:label="Nearby Hospitals" />
+
+        <activity
+            android:name=".RegisterDonorActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Bloodbank"
+            android:label="Register as Donor" />
+
+        <activity
+            android:name=".RequestBloodActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Bloodbank"
+            android:label="Request Blood" />
+
+        <activity
+            android:name=".FindDonorsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Bloodbank"
+            android:label="Find Donors" />
+
+    </application>
+
+</manifest>
